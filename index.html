@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIR CANVA DRAWING</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="startbtn">Click to draw</button>
+
+    <div class="controls hidden">
+        <button id="resetbtn">CLEAR</button>
+        <button id="stopbtn">STOP</button>
+        <input type="color" id="colorpicker" value="#ff0000">
+    </div>
+
+    <video id="video" autoplay playsinline></video>
+    <canvas id="canvas"></canvas>
+
+   <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.2.0/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/hand-pose-detection@2.0.1/dist/hand-pose-detection.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
